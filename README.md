@@ -1,4 +1,4 @@
-# AI Site Agent
+# Domain Monster
 
 AI-native service that turns a natural-language request into a live website:
 
