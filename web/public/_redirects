@@ -1,0 +1,9 @@
+# API/docs endpoints live on 77.42.88.70
+/docs          http://77.42.88.70/docs          301
+/openapi.json  http://77.42.88.70/openapi.json  301
+/capabilities  http://77.42.88.70/capabilities  301
+/health        http://77.42.88.70/health        301
+
+# Standard SPA fallback: serve index.html for all routes (Cloudflare handles client-side routing).
+# Note: __spa-fallback.html rewrites don't work reliably on Cloudflare Pages (308 redirect issue).
+/*    /index.html   200
